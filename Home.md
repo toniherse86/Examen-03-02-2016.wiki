@@ -68,4 +68,6 @@ Los frameworks mas populares son:
 
 BITNAMI
 
-Bitnami es una biblioteca de instaladores o paquetes de software para aplicaciones web y pilas de desarrollo , así como dispositivos virtuales
+Bitnami es una biblioteca de instaladores o paquetes de software para aplicaciones web y pilas de desarrollo , así como dispositivos virtuales.
+Bitnami dispone de un servidor con el que podemos trabajar en el diseño de una pagina web sin necesidad de tener internet.
+Desde el terminal podemos introducir los comandos y crear una estructura basica de una web con HTML CSS y JS.
